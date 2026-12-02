@@ -312,12 +312,131 @@
 
     </main>
 
+<<<<<<< HEAD
     <!-- RODAPÉ -->
     <footer class="rodape">
+=======
+     <!-- Área de sugestões e dúvidas -->
+            <div id="area-formulario">
+
+
+                <h3>Envie sua sugestão ou dúvida</h3>
+
+
+                <form id="formulario-contato">
+
+
+                    <label for="duvidas">
+                        Sugestões e dúvidas:
+                    </label>
+
+
+                    <textarea
+                        id="duvidas"
+                        name="duvidas"
+                        placeholder="Digite aqui suas sugestões ou dúvidas..."
+                        rows="20"
+                        cols="50"
+                        required></textarea>
+
+
+                    <!-- Botão de envio -->
+                    <div class="botao-envio">
+
+
+                        <button type="submit" class="btn-enviar">
+                            Enviar mensagem
+                        </button>
+
+
+                    </div>
+
+
+                </form>
+
+
+            </div>
+
+
+
+
+            <!-- Mensagem exibida após o envio -->
+            <p id="mensagem" style="display: none;" aria-live="polite">
+
+
+                Obrigado pelo contato!
+                Sua mensagem foi enviada com sucesso.
+
+
+            </p>
+
+
+        </section>
+
+
+    </main>
+
+
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+
+
+>>>>>>> 57b760ce152d39d81752be16fc48c3e27d41d99c
         <p>
             &copy; 2026 PixelGear eSports Store.
             Todos os direitos reservados.
         </p>
+<<<<<<< HEAD
+=======
+
+
+    </footer>
+
+
+
+
+    <!-- SCRIPT PARA O ENVIO DO FORMULÁRIO -->
+    <script>
+
+
+        const formulario = document.getElementById("formulario-contato");
+
+
+        formulario.addEventListener("submit", function(event) {
+
+
+            // Impede o recarregamento da página
+            event.preventDefault();
+
+
+            // Esconde a área de sugestões e dúvidas
+            document.getElementById("area-formulario").style.display = "none";
+
+
+            // Exibe a mensagem de confirmação
+            document.getElementById("mensagem").style.display = "block";
+
+
+        });
+
+
+    </script>
+
+
+</body>
+
+
+</html>
+
+
+    <footer>
+        <center>        
+        <p>&copy; 2026 PixelGear eSports Store.</p>
+        <p>Todos os direitos reservados.</p>
+        </center>
+>>>>>>> 57b760ce152d39d81752be16fc48c3e27d41d99c
     </footer>
 
     <!-- SCRIPT DOS FORMULÁRIOS -->
