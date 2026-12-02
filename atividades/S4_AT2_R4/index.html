@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-br">
 
@@ -13,25 +14,21 @@
 
 <body>
 
-
+    <!-- CABEÇALHO -->
     <header>
-            <center>
-                <h1><b>PixelGear eSports Store</b></h1>
-                <h2>---- Seu próximo nível começa aqui ----</h2>
-                <h3>Uma loja especializada em produtos gamers, oferecendo computadores,</h3>
-                <h3>periféricos e acessórios para jogadores que buscam qualidade e desempenho.</h3>
-            </center>
+        <h1><b>PixelGear eSports Store</b></h1>
+        <h2>---- Seu próximo nível começa aqui ----</h2>
+        <h3>Uma loja especializada em produtos gamers, oferecendo computadores,</h3>
+        <h3>periféricos e acessórios para jogadores que buscam qualidade e desempenho.</h3>
     </header>
-
 
     <main>
 
-
+        <!-- PRODUTOS -->
         <section id="produtos">
-            <h2>Produtos </h2>
+            <h2>Produtos</h2>
 
             <div class="lista-produtos">
-
 
                 <article class="produto">
                     <h3>PC Gamer</h3>
@@ -40,7 +37,6 @@
                     <p class="preco"><b>R$ 4.500,00</b></p>
                 </article>
 
-
                 <article class="produto">
                     <h3>Teclado Mecânico</h3>
                     <img src="imagens/teclado.jpg" alt="Teclado mecânico gamer">
@@ -48,8 +44,6 @@
                     <p class="preco"><b>R$ 890,00</b></p>
                 </article>
 
-
-                
                 <article class="produto">
                     <h3>Mouse Gamer</h3>
                     <img src="imagens/mouse_gamer.webp" alt="Mouse gamer">
@@ -57,8 +51,6 @@
                     <p class="preco"><b>R$ 350,00</b></p>
                 </article>
 
-
-                
                 <article class="produto">
                     <h3>Headset Gamer</h3>
                     <img src="imagens/headset.jpg" alt="Headset gamer">
@@ -66,14 +58,12 @@
                     <p class="preco"><b>R$ 280,00</b></p>
                 </article>
 
-
                 <article class="produto">
                     <h3>Monitor Gamer</h3>
                     <img src="imagens/monitor.jpg" alt="Monitor gamer">
                     <p>Imagens fluidas e excelente qualidade visual.</p>
                     <p class="preco"><b>R$ 1.200,00</b></p>
                 </article>
-
 
                 <article class="produto">
                     <h3>Cadeira Gamer</h3>
@@ -85,9 +75,69 @@
             </div>
         </section>
 
+        <!-- TABELA DE PRODUTOS -->
+        <section id="tabela-produtos">
+            <h2>Tabela de Produtos</h2>
 
+            <table>
+                <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>Descrição</th>
+                        <th>Valor</th>
+                        <th>Quantidade em Estoque</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>PC Gamer</td>
+                        <td>Computadores para jogos de alto desempenho.</td>
+                        <td>R$ 4.500,00</td>
+                        <td>5</td>
+                    </tr>
+
+                    <tr>
+                        <td>Teclado Mecânico</td>
+                        <td>Precisão e conforto durante as partidas.</td>
+                        <td>R$ 890,00</td>
+                        <td>12</td>
+                    </tr>
+
+                    <tr>
+                        <td>Mouse Gamer</td>
+                        <td>Agilidade e precisão nos movimentos.</td>
+                        <td>R$ 350,00</td>
+                        <td>20</td>
+                    </tr>
+
+                    <tr>
+                        <td>Headset Gamer</td>
+                        <td>Áudio imersivo e comunicação clara.</td>
+                        <td>R$ 280,00</td>
+                        <td>15</td>
+                    </tr>
+
+                    <tr>
+                        <td>Monitor Gamer</td>
+                        <td>Imagens fluidas e excelente qualidade visual.</td>
+                        <td>R$ 1.200,00</td>
+                        <td>8</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cadeira Gamer</td>
+                        <td>Conforto e ergonomia para jogar.</td>
+                        <td>R$ 850,00</td>
+                        <td>6</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- SOBRE NÓS -->
         <section id="sobre" class="sobre">
-            <h2>Sobre nós </h2>
+            <h2>Sobre nós</h2>
 
             <p>
                 A PixelGear eSports Store é uma loja especializada
@@ -99,10 +149,9 @@
                 Valorizamos a inovação, a confiança e a satisfação
                 dos nossos clientes.
             </p>
-
         </section>
 
-
+        <!-- CONTATO -->
         <section id="contato" class="contato">
             <h2>Entre em contato</h2>
 
@@ -115,19 +164,194 @@
                 href="https://wa.me/55SEUNUMERO"
                 target="_blank"
                 rel="noopener noreferrer">
-                Fale conosco pelo WhatsApp
+                WhatsApp!
             </a>
+        </section>
+
+        <!-- FORMULÁRIO DE SUGESTÕES E DÚVIDAS -->
+        <section id="area-formulario">
+            <h2>Envie sua sugestão ou dúvida</h2>
+
+            <form id="formulario-contato">
+
+                <fieldset>
+                    <legend>Sugestões e dúvidas</legend>
+
+                    <label for="duvidas">
+                        Escreva sua mensagem:
+                    </label>
+
+                    <textarea
+                        id="duvidas"
+                        name="duvidas"
+                        placeholder="Digite aqui suas sugestões ou dúvidas..."
+                        rows="5"
+                        required></textarea>
+
+                    <button type="submit" class="btn-enviar">
+                        Enviar mensagem
+                    </button>
+                </fieldset>
+
+            </form>
+
+            <p id="mensagem" class="mensagem" style="display: none;">
+                Obrigado pelo contato! Para enviar sua mensagem,
+                fale conosco pelo WhatsApp.
+            </p>
+        </section>
+
+        <!-- FORMULÁRIO DE ORÇAMENTO -->
+        <section id="orcamento">
+            <h2>Solicite seu orçamento</h2>
+
+            <form id="formulario-orcamento">
+
+                <!-- GRUPO 1: DADOS DO CLIENTE -->
+                <fieldset>
+                    <legend>1. Dados do Cliente</legend>
+
+                    <p>
+                        <label for="nome">Nome completo:</label>
+                        <input type="text" id="nome" name="nome"
+                            placeholder="Digite seu nome" required>
+                    </p>
+
+                    <p>
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email"
+                            placeholder="seuemail@exemplo.com" required>
+                    </p>
+
+                    <p>
+                        <label for="telefone">WhatsApp:</label>
+                        <input type="tel" id="telefone" name="telefone"
+                            placeholder="(11) 99999-9999" required>
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <!-- GRUPO 2: PREFERÊNCIAS DE COMPRA -->
+                <fieldset>
+                    <legend>2. Preferências de Compra</legend>
+
+                    <p>
+                        <label for="produto">Escolha o produto desejado:</label>
+
+                        <select id="produto" name="produto" required>
+                            <option value="">Selecione um produto</option>
+                            <option value="pc">PC Gamer</option>
+                            <option value="teclado">Teclado Mecânico</option>
+                            <option value="mouse">Mouse Gamer</option>
+                            <option value="headset">Headset Gamer</option>
+                            <option value="monitor">Monitor Gamer</option>
+                            <option value="cadeira">Cadeira Gamer</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <strong>Qual é a finalidade da compra?</strong><br>
+
+                        <input type="radio" id="jogos"
+                            name="finalidade" value="jogos" required>
+                        <label for="jogos">Jogos eletrônicos</label><br>
+
+                        <input type="radio" id="trabalho"
+                            name="finalidade" value="trabalho">
+                        <label for="trabalho">Trabalho e estudos</label><br>
+
+                        <input type="radio" id="streaming"
+                            name="finalidade" value="streaming">
+                        <label for="streaming">Streaming e criação de conteúdo</label>
+                    </p>
+
+                    <p>
+                        <strong>Serviços adicionais:</strong><br>
+
+                        <input type="checkbox" id="garantia"
+                            name="adicionais" value="garantia">
+                        <label for="garantia">Garantia estendida</label><br>
+
+                        <input type="checkbox" id="montagem"
+                            name="adicionais" value="montagem">
+                        <label for="montagem">Montagem do equipamento</label><br>
+
+                        <input type="checkbox" id="entrega"
+                            name="adicionais" value="entrega">
+                        <label for="entrega">Entrega em domicílio</label>
+                    </p>
+
+                    <p>
+                        <label for="observacoes">Observações:</label>
+
+                        <textarea id="observacoes" name="observacoes"
+                            rows="4"
+                            placeholder="Digite suas dúvidas ou preferências..."></textarea>
+                    </p>
+
+                </fieldset>
+
+                <br>
+
+                <button type="submit" class="btn-enviar">
+                    Enviar solicitação
+                </button>
+
+                <button type="reset" class="btn-limpar">
+                    Limpar campos
+                </button>
+
+            </form>
+
+            <p id="mensagem-orcamento" class="mensagem" style="display: none;">
+                Formulário preenchido! Para concluir seu atendimento,
+                entre em contato pelo WhatsApp.
+            </p>
         </section>
 
     </main>
 
-
-    <footer>
-        <center>        
-        <p>&copy; 2026 PixelGear eSports Store.</p>
-        <p>Todos os direitos reservados.</p>
-        </center>
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <p>
+            &copy; 2026 PixelGear eSports Store.
+            Todos os direitos reservados.
+        </p>
     </footer>
+
+    <!-- SCRIPT DOS FORMULÁRIOS -->
+    <script>
+
+        // Formulário de sugestões e dúvidas
+        const formulario = document.getElementById("formulario-contato");
+
+        formulario.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            document.getElementById("area-formulario").style.display = "none";
+
+            document.getElementById("mensagem").style.display = "block";
+
+        });
+
+
+        // Formulário de orçamento
+        const formularioOrcamento = document.getElementById("formulario-orcamento");
+
+        formularioOrcamento.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            formularioOrcamento.style.display = "none";
+
+            document.getElementById("mensagem-orcamento").style.display = "block";
+
+        });
+
+    </script>
 
 </body>
 </html>
+```

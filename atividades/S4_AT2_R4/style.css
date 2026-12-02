@@ -1,3 +1,6 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
 body {
     background-color: #12121C;
     color: #FFFFFF;
@@ -7,6 +10,8 @@ body {
     line-height: 1.6;
 }
 
+
+/* CABEÇALHO */
 
 header {
     background-color: #252538;
@@ -32,12 +37,13 @@ header h3 {
 }
 
 
+/* SEÇÕES */
+
 section {
     max-width: 1100px;
     margin: 40px auto;
     padding: 20px;
 }
-
 
 section h2 {
     color: #8B5CF6;
@@ -46,12 +52,13 @@ section h2 {
 }
 
 
+/* PRODUTOS */
+
 .lista-produtos {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
 }
-
 
 .produto {
     background-color: #252538;
@@ -61,21 +68,17 @@ section h2 {
     text-align: center;
     box-sizing: border-box;
 
-
     display: flex;
     flex-direction: column;
     align-items: center;
 
-
     transition: transform 0.3s, border-color 0.3s;
 }
-
 
 .produto:hover {
     transform: translateY(-5px);
     border-color: #8B5CF6;
 }
-
 
 .produto img {
     width: 100%;
@@ -86,19 +89,16 @@ section h2 {
     margin-bottom: 12px;
 }
 
-
 .produto h3 {
     color: #C4B5FD;
     font-size: 19px;
     margin: 8px 0;
 }
 
-
 .produto p {
     font-size: 14px;
     color: #D1D1E0;
 }
-
 
 .produto .preco {
     color: #22D3EE;
@@ -106,6 +106,40 @@ section h2 {
     margin-top: auto;
 }
 
+
+/* TABELA DE PRODUTOS */
+
+#tabela-produtos {
+    overflow-x: auto;
+}
+
+#tabela-produtos table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #252538;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#tabela-produtos th {
+    background-color: #8B5CF6;
+    color: #FFFFFF;
+    padding: 15px;
+}
+
+#tabela-produtos td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #45405F;
+    color: #D1D1E0;
+}
+
+#tabela-produtos tr:hover {
+    background-color: #33334A;
+}
+
+
+/* SOBRE NÓS */
 
 .sobre {
     background-color: #1B1B2A;
@@ -115,13 +149,14 @@ section h2 {
 }
 
 
+/* CONTATO */
+
 .contato {
     text-align: center;
     background-color: #1B1B2A;
     border-radius: 15px;
     padding: 30px 20px;
 }
-
 
 .botao-whatsapp {
     display: inline-block;
@@ -134,11 +169,107 @@ section h2 {
     margin-top: 10px;
 }
 
-
 .botao-whatsapp:hover {
     background-color: #1DA851;
 }
 
+
+/* FORMULÁRIOS */
+
+#area-formulario fieldset,
+#orcamento fieldset {
+    background-color: #252538;
+    border: 2px solid #8B5CF6;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+#area-formulario legend,
+#orcamento legend {
+    color: #22D3EE;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+#area-formulario label,
+#orcamento label {
+    color: #FFFFFF;
+}
+
+#area-formulario textarea,
+#orcamento input[type="text"],
+#orcamento input[type="email"],
+#orcamento input[type="tel"],
+#orcamento select,
+#orcamento textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid #45405F;
+    border-radius: 6px;
+    background-color: #1B1B2A;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+}
+
+#area-formulario textarea,
+#orcamento textarea {
+    resize: vertical;
+}
+
+#orcamento input[type="radio"],
+#orcamento input[type="checkbox"] {
+    accent-color: #8B5CF6;
+}
+
+
+/* BOTÕES DOS FORMULÁRIOS */
+
+.btn-enviar,
+.btn-limpar {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-right: 10px;
+}
+
+.btn-enviar {
+    background-color: #8B5CF6;
+    color: #FFFFFF;
+}
+
+.btn-limpar {
+    background-color: #45405F;
+    color: #FFFFFF;
+}
+
+.btn-enviar:hover {
+    background-color: #7041D8;
+}
+
+.btn-limpar:hover {
+    background-color: #5A5575;
+}
+
+
+/* MENSAGENS */
+
+.mensagem {
+    color: #22D3EE;
+    text-align: center;
+    font-weight: bold;
+    background-color: #252538;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+/* RODAPÉ */
 
 footer {
     background-color: #252538;
@@ -154,9 +285,42 @@ footer p {
 }
 
 
+/* RESPONSIVIDADE */
+
 @media (max-width: 850px) {
+
     .lista-produtos {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
+    #tabela-produtos table {
+        min-width: 650px;
+    }
+
 }
+
+@media (max-width: 550px) {
+
+    .lista-produtos {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    header h2 {
+        font-size: 18px;
+    }
+
+    header h3 {
+        font-size: 14px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+}
+
 
